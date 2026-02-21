@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "clarity_engine_agent",
+      "type": "Agent",
+      "label": "Clarity Engine Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Explanation Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "clarity_engine_agent"
+    },
+    {
+      "source": "clarity_engine_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Clarity Engine Agent",
+      "agent_id": "69996e248cfc4d116987bcfc"
+    }
+  ]
+}

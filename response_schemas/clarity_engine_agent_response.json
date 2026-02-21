@@ -1,0 +1,38 @@
+{
+  "agent_name": "Clarity Engine Agent",
+  "agent_id": "69996e248cfc4d116987bcfc",
+  "description": "Generates structured 60-90 word concept explanations following a strict three-part formula (explanation + why it matters + example). Handles both concise and expanded modes.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "explanation": "string",
+    "why_it_matters": "string",
+    "example": "string",
+    "misconceptions": [
+      "string"
+    ],
+    "tips": [
+      "string"
+    ],
+    "related_topics": [
+      "string"
+    ],
+    "mode": "string"
+  },
+  "example_response": {
+    "explanation": "Direct clear explanation of the concept",
+    "why_it_matters": "Why this concept matters in everyday life",
+    "example": "A concrete real-world example",
+    "misconceptions": [
+      "sample string"
+    ],
+    "tips": [
+      "sample string"
+    ],
+    "related_topics": [
+      "sample string"
+    ],
+    "mode": "The response mode"
+  }
+}

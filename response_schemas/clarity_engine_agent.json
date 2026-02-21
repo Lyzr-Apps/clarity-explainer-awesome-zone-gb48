@@ -1,0 +1,16 @@
+{
+  "agent_name": "Clarity Engine Agent",
+  "agent_id": "69996e248cfc4d116987bcfc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "explanation": "string",
+    "why_it_matters": "string",
+    "example": "string",
+    "misconceptions": "string[]",
+    "tips": "string[]",
+    "related_topics": "string[]",
+    "mode": "string (concise | expanded)"
+  }
+}
